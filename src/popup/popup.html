@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Midjourney SREF Downloader</title>
+    <link rel="stylesheet" href="styles/popup.css" />
+  </head>
+  <body class="w-80 bg-slate-950 p-4 font-sans text-slate-50">
+    <header class="flex items-center gap-3">
+      <img src="icons/icon48.png" width="44" height="44" alt="" />
+      <div>
+        <h1 class="text-sm font-semibold">Midjourney SREF Downloader</h1>
+        <p class="text-xs text-slate-400">Eight style images in one lossless PNG</p>
+      </div>
+    </header>
+    <button
+      id="download"
+      type="button"
+      class="mt-4 w-full rounded-lg bg-violet-300 px-3 py-2.5 text-sm font-semibold text-violet-950 hover:bg-violet-200 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-violet-300 disabled:opacity-60"
+    >
+      Download SREF grid
+    </button>
+    <p id="status" role="status" class="mt-3 text-xs leading-5 text-slate-300 empty:hidden"></p>
+    <script src="popup.js" type="module"></script>
+  </body>
+</html>

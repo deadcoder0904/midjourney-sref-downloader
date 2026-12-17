@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="bento-blue" x1="18" y1="18" x2="56" y2="71" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#2563eb"/>
+      <stop offset="1" stop-color="#38bdf8"/>
+    </linearGradient>
+    <linearGradient id="bento-amber" x1="18" y1="78" x2="56" y2="110" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f59e0b"/>
+      <stop offset="1" stop-color="#fde047"/>
+    </linearGradient>
+    <linearGradient id="bento-coral" x1="63" y1="18" x2="110" y2="50" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f43f5e"/>
+      <stop offset="1" stop-color="#fb923c"/>
+    </linearGradient>
+    <linearGradient id="bento-emerald" x1="63" y1="57" x2="83" y2="110" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#059669"/>
+      <stop offset="1" stop-color="#34d399"/>
+    </linearGradient>
+    <linearGradient id="bento-purple" x1="90" y1="57" x2="110" y2="110" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#7c3aed"/>
+      <stop offset="1" stop-color="#e879f9"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="4" y="4" width="120" height="120" rx="28" fill="#18181b"/>
+  <rect x="5" y="5" width="118" height="118" rx="27" fill="none" stroke="#ffffff" stroke-opacity="0.1" stroke-width="2"/>
+
+  <!-- Asymmetric 5-tile Bento Moodboard -->
+  <rect x="18" y="18" width="38" height="53" rx="10" fill="url(#bento-blue)"/>
+  <rect x="18" y="78" width="38" height="32" rx="10" fill="url(#bento-amber)"/>
+  <rect x="63" y="18" width="47" height="32" rx="10" fill="url(#bento-coral)"/>
+  <rect x="63" y="57" width="20" height="53" rx="9" fill="url(#bento-emerald)"/>
+  <rect x="90" y="57" width="20" height="53" rx="9" fill="url(#bento-purple)"/>
+
+  <!-- Minimal AI sparkle in focal tile -->
+  <path d="M37 33.5c1.2 6.8 3.2 8.8 10 10-6.8 1.2-8.8 3.2-10 10-1.2-6.8-3.2-8.8-10-10 6.8-1.2 8.8-3.2 10-10z" fill="#ffffff" fill-opacity="0.92"/>
+</svg>

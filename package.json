@@ -1,0 +1,41 @@
+{
+  "name": "midjourney-sref-downloader",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "bun run build:chrome && bun run zip:chrome",
+    "dev": "BROWSER=chrome bun run build:dev && BROWSER=chrome bun --watch scripts/build.ts",
+    "build:chrome": "BROWSER=chrome NODE_ENV=production bun run build:prod",
+    "build:firefox": "BROWSER=firefox NODE_ENV=production bun run build:prod",
+    "build:all": "bun run build:chrome",
+    "build:dev": "bun run scripts/build.ts",
+    "build:prod": "NODE_ENV=production bun run scripts/build.ts",
+    "icons": "bun run scripts/generate-icons.ts",
+    "icons:check": "bun run scripts/generate-icons.ts --check",
+    "test": "bun test",
+    "typecheck": "tsc --noEmit",
+    "check": "bun run typecheck && bun test",
+    "lint": "oxlint --type-aware .",
+    "fmt": "oxfmt . --ignore-path .oxfmtignore",
+    "fmt:check": "oxfmt --check . --ignore-path .oxfmtignore",
+    "zip": "bun run scripts/zip.ts",
+    "zip:chrome": "BROWSER=chrome bun run scripts/zip.ts",
+    "clean": "rimraf dist",
+    "lint:fix": "oxlint --type-aware --fix ."
+  },
+  "dependencies": {
+    "webextension-polyfill": "^0.12.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.3.5",
+    "@types/bun": "^1.4.5",
+    "@types/webextension-polyfill": "^0.12.6",
+    "oxfmt": "^0.83.0",
+    "oxlint": "^1.98.0",
+    "oxlint-tsgolint": "^7.0.2009",
+    "rimraf": "^6.1.5",
+    "sharp": "^0.35.6",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^7.0.2"
+  }
+}
